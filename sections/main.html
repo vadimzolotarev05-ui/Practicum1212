@@ -1,0 +1,20 @@
+﻿<section id="main" class="section">
+  <div class="hero">
+    <h2 data-i18n="main.welcome">Добро пожаловать в мир робототехники!</h2>
+    <div class="hero-img-wrap" style="cursor:default;">
+      <img src="wedo-logo.png.webp" alt="LEGO WeDo 2.0" style="max-height:300px;object-fit:contain;background:#fff;padding:20px;">
+    </div>
+    <div class="features">
+      <div class="feat" onclick="show('r1')" data-i18n-title="nav.theory"><div class="icon">📘</div><h3 data-i18n="main.sections">8 разделов</h3><p data-i18n="main.sections.desc">Теория от основ до проектов</p></div>
+      <div class="feat" onclick="show('p1')" data-i18n-title="nav.practice"><div class="icon">🛠️</div><h3 data-i18n="main.tasks">8 заданий</h3><p data-i18n="main.tasks.desc">Практикум с пошаговыми подсказками</p></div>
+      <div class="feat" onclick="show('t1')" data-i18n-title="nav.tests"><div class="icon">📝</div><h3 data-i18n="main.tests">8 тестов</h3><p data-i18n="main.tests.desc">Проверь знания с разбором ошибок</p></div>
+      <div class="feat" onclick="show('gloss')" data-i18n-title="nav.glossary"><div class="icon">📚</div><h3 data-i18n="main.glossary">Глоссарий</h3><p data-i18n="main.glossary.desc">50+ терминов по робототехнике</p></div>
+    </div>
+    <div class="progress-tracker">
+      <h4><span data-i18n="main.progress">📊 Мой прогресс</span> <span id="progressCount" style="font-weight:400;font-size:.85rem;color:var(--muted)"></span></h4>
+      <div class="progress-steps" id="progressSteps"></div>
+      <button class="btn secondary" onclick="resetProgress()" style="margin-top:12px;font-size:.78rem;padding:5px 14px;" data-i18n="main.reset">🔄 Сбросить прогресс</button>
+    </div>
+    <button class="btn" onclick="show('r1')" style="margin-top:10px" data-i18n="main.start">🚀 Начать обучение</button>
+  </div>
+</section>
